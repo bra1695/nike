@@ -3,7 +3,7 @@ import { X, Plus, Minus, ShoppingBag } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 
 const CartSidebar = () => {
-  const { items, isOpen, setIsOpen, removeFromCart, updateQuantity, totalItems, totalPrice } = useCart();
+  const { items, isOpen, setIsOpen, updateQuantity, totalItems, totalPrice } = useCart();
 
   return (
     <AnimatePresence>
